@@ -17,4 +17,4 @@ Now click on the `+` button. A dialog will show up.
 
 Type in the search box `OpenBangla` and the OpenBangla Keyboard will show up! Select it and click `Add` then Close the window.
 
-:tada: You have successfully installed OpenBangla Keyboard and its ready to use!
+:tada: You have successfully installed OpenBangla Keyboard and its ready for use!
