@@ -1,0 +1,1 @@
+# How to Select Keyboard Layout (other than Phonetic) on Ubuntu Linux?
