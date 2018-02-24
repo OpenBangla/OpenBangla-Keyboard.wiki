@@ -19,4 +19,4 @@ Type in the search box `OpenBangla` and the OpenBangla Keyboard will show up! Se
 
 :tada: You have successfully installed OpenBangla Keyboard and its ready for use!
 
-See [Getting started using OpenBangla Keyboard](Getting started using OpenBangla Keyboard)
+See [Getting started using OpenBangla Keyboard](Getting-started-using-OpenBangla-Keyboard)
