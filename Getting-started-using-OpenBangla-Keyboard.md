@@ -1,5 +1,5 @@
 # Getting started using OpenBangla Keyboard
-See [Installing OpenBangla Keyboard](Installing OpenBangla Keyboard)
+See [Installing OpenBangla Keyboard](Installing-OpenBangla-Keyboard)
 
 After you have installed OpenBangla Keyboard, its time to using it!
 
