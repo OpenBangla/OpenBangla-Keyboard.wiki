@@ -1,9 +1,9 @@
 # Getting started using OpenBangla Keyboard
 See [Installing OpenBangla Keyboard](Installing-OpenBangla-Keyboard)
 
-After you have installed OpenBangla Keyboard, its time to using it!
+After you have installed OpenBangla Keyboard, it is time to use it!
 
-Open OpenBangla Keyboard. In Ubuntu, its like this
+To start OpenBangla Keyboard in Ubuntu, search it on the Dash menu (Unity Desktop) and Click on the OpenBangla Keyboard icon.
 
 ![dash](https://cloud.githubusercontent.com/assets/9459891/15997767/ad533570-3159-11e6-999c-ec50b5b6f659.png)
 
