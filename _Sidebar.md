@@ -6,4 +6,4 @@
 
 **Configuration**
 * Ubuntu Unity DE (=< 17.04)
-* Ubuntu Gnome DE (>= 17.10)
+* [Ubuntu Gnome DE (>= 17.10)](Configure-on-Gnome-DE)
