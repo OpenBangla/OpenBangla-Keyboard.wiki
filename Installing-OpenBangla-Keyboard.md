@@ -2,11 +2,13 @@
 Here we will show how to install OpenBangla Keyboard. Don't be afraid, installing OpenBangla Keyboard is very easy!
 ## Getting started
 Download the installer package from [releases](https://github.com/OpenBangla/OpenBangla-Keyboard/releases) section.
-### Using the the installer file
-Run the package with your's distribution's package manager(Ubuntu Software on Ubuntu). After the installation completes, you have to logout from your session.
+### Using the installer file
+Run the package with your's distribution's package manager(Ubuntu Software on Ubuntu). After the installation completes, you have to log out from your session.
 ### Setup OpenBangla Keyboard
+**For Unity DE (up to Ubuntu 17.4)**
+
 We have installed OpenBangla Keyboard! Now we have to setup it.
-Ok, lets open your `Text Entry Settings`
+Ok, let's open your `Text Entry Settings`
 
 ![textentry](https://cloud.githubusercontent.com/assets/9459891/15997189/e7c82dd4-3152-11e6-96dd-e03c058312d5.png)
 
