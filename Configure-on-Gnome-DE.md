@@ -1,0 +1,1 @@
+# Gnome Desktop এ যেভাবে Configure করবেন।
