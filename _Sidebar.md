@@ -5,5 +5,5 @@
 * [Package](Installing-OpenBangla-Keyboard)
 
 **Configuration**
-* Ubuntu (=< 17.04)
-* Ubuntu (>= 17.10)
+* Ubuntu Unity DE (=< 17.04)
+* Ubuntu Gnome DE (>= 17.10)
