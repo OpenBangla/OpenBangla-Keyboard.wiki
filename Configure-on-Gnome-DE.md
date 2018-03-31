@@ -1,6 +1,6 @@
 # Gnome Desktop এ যেভাবে Configure করবেন।
 ### শুরুর আগে:
-কনফিগার করার আগে অবশ্যই আপনাকে [OpenBangla-Keyboard](https://github.com/OpenBangla/OpenBangla-Keyboard) Install করে নিতে হবে। Install করার পর একবার restart করে নেয়া ভাল, তা না করলে অনেক সময় Settings এ OpenBangla-Keyboard এর option যোগ হয় না।
+কনফিগার করার আগে অবশ্যই আপনাকে [OpenBangla-Keyboard](https://github.com/OpenBangla/OpenBangla-Keyboard) Install করে নিতে হবে। Install করার পর একবার logout করে নিতে হবে, তা না করলে Settings এ OpenBangla-Keyboard এর option দেখা যাবে না।
 
 ### যা করা লাগবে:
 ![Search](https://preview.ibb.co/cwvKX7/Screenshot_from_2018_04_01_00_20_01_c.png)
