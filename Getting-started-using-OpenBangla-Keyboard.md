@@ -9,6 +9,6 @@ To start OpenBangla Keyboard in Ubuntu, search it on the Dash menu (Unity Deskto
 
 Now open your text editor. Select your keyboard layout in OpenBangla Keyboard Topbar and press `Super + Space` keys. :tada: Start writing!
 
-**FYI: Super = Windows Key**
+_FYI: Super = Windows Key_
 
 ![start](https://cloud.githubusercontent.com/assets/9459891/15997817/38b8dc0a-315a-11e6-8023-2a0e94e40935.png)
