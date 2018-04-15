@@ -1,4 +1,4 @@
-# How to Select Keyboard Layout (other than Phonetic) on Ubuntu Linux?
+# How to Select Keyboard Layout (other than Phonetic)?
 প্রথমে OpenBangla-Keyboard টি চালু করুন এখানে দেখানো [পদ্ধতিতে](Getting-started-using-OpenBangla-Keyboard)।
 সফল ভাবে চালু করার পর এরকম একটি UI দেখতে পাবেন।
 
