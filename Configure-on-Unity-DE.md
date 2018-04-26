@@ -2,7 +2,7 @@
 Make Sure you have installed [OpenBangla-Keyboard](https://github.com/OpenBangla/OpenBangla-Keyboard) before you proceed.
 
 ### Setup OpenBangla Keyboard
-**For Unity DE (up to Ubuntu 17.4)**
+**For Unity DE (up to Ubuntu 17.04)**
 
 We have installed OpenBangla Keyboard! Now we have to setup it.
 Ok, let's open your `Text Entry Settings`
