@@ -1,19 +1,45 @@
 # Installing OpenBangla Keyboard
 Here we will show how to install OpenBangla Keyboard. Don't be afraid, installing OpenBangla Keyboard is very easy!
-## Ubuntu and it's derivatives
+
+## Before you start
+> If you had installed OpenBangla Keyboard 1.2.0 or earlier version, please uninstall it first.
+> Make sure you have a working internet connection. Your package manager might need to download dependencies when installing.
+### Ubuntu and its derivatives
 We provide Deb packages for Ubuntu 16.04 LTS, 17.10 and 18.04 LTS version. Download installation package from [releases page](https://github.com/OpenBangla/OpenBangla-Keyboard/releases) and install OpenBangla Keyboard on your system by opening the file in Software Installer or by running the following command:
 ```bash
-$ sudo apt install ./path/to/OpenBanglaKeyboard/package
+$ sudo apt install ./path/to/OpenBanglaKeyboard/package.deb
 ```
 After the installation completes, you have to log out from your session. If your Ubuntu version is 17.04 or earlier visit [Configure on Unity DE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-Unity-DE) otherwise visit [Configure on Gnome DE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-Gnome-DE).
-## Fedora and it's derivatives
+### Fedora and its derivatives
 We provide RPM package for Fedora 27 version. Download installation package from [releases page](https://github.com/OpenBangla/OpenBangla-Keyboard/releases) and install OpenBangla Keyboard on your system by opening the file in Software Installer or by running the following command:
 ```bash
-$ sudo dnf install ./path/to/OpenBanglaKeyboard/package
+$ sudo dnf install ./path/to/OpenBanglaKeyboard/package.rpm
 ```
-After the installation completes, you have to log out from your session. You will need to [configure Gnome DE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-Gnome-DE) for OpenBangla Keyboard to work.
-<!---
-## Installing from packages
-OpenBangla Keyboard comes with `Deb` and `RPM` packages. Download the installer package from [releases](https://github.com/OpenBangla/OpenBangla-Keyboard/releases) section.
-### Using the installer file
-Run the package with your's distribution's package manager(Ubuntu Software on Ubuntu). After the installation completes, you have to log out from your session. Use iBus UI or run `ibus-setup` to add **OpenBangla Keyboard**. To get help on configuring OpenBangla Keyboard, visit [Configure on Gnome DE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-Gnome-DE) or [Configure on Unity DE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-Unity-DE).-->
+After the installation completes, you have to log out of your session. You will need to [configure Gnome DE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-Gnome-DE) for OpenBangla Keyboard to work.
+### Arch Linux and it's derivatives
+There are two packages for OpenBangla-Keyboard in the Arch User Repository(AUR). Use `openbangla-keyboard` if you want to make and install the package from source. Otherwise, use `openbangla-keyboard-bin` to use the binary package released for Arch and its derivatives by the maintainer. You can install it in one command with your favorite aur helper. Example commands for some popular tools:
+```
+$ ## openbangla-keyboard
+$ pacaur -S openbangla-keyboard
+$ yay -S openbangla-keyboard
+$ yaourt -S openbangla-keyboard
+
+$ ## openbangla-keyboard-bin
+$ pacaur -S openbangla-keyboard-bin
+$ yay -S openbangla-keyboard-bin
+$ yaourt -S openbangla-keyboard-bin
+```
+Or install manually:
+```
+sudo pacman -S base-devel git
+git clone https://aur.archlinux.org/openbangla-keyboard.git
+cd openbangla-keyboard
+makepkg -risc
+```
+We also provide a `.pkg.tar.xz` package for Arch Linux which you can easily install by following any of the above instruction for `openbangla-keyboard-bin`. If you want to install it manually, download the installation package from [releases page](https://github.com/OpenBangla/OpenBangla-Keyboard/releases) and install OpenBangla Keyboard on your system by running the following command:
+```bash
+$ sudo pacman -U <package.pkg.tar.xz>
+```
+After the installation completes, you have to log out of your session. You will have to configure your desktop environment. Please visit [wiki for details](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki).
+### Other
+Linux packages can be downloaded from [here](https://github.com/OpenBangla/OpenBangla-Keyboard/releases)
