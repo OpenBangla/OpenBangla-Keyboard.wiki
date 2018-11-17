@@ -43,3 +43,5 @@ $ sudo pacman -U <package.pkg.tar.xz>
 After the installation completes, you have to log out of your session. You will have to configure your desktop environment. Please visit [wiki for details](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki).
 ### Other
 Linux packages can be downloaded from [here](https://github.com/OpenBangla/OpenBangla-Keyboard/releases)
+
+How to uninstall:
