@@ -30,7 +30,7 @@ Select it and click on **Add**. You'll now see two input methods listed on the *
 
 ![ibus_dialog_box](https://user-images.githubusercontent.com/32275394/53182935-a404a080-3624-11e9-9a54-df6a2b4150c5.png)
 
-* Reboot your system. **(This is important, if you don't reboot, no changes will take effect)**
+* Reboot your system. **(This is important, if you don't reboot, the changes might not take effect)**
 
 
 ### That's it! You are done! Now you can type Bangla using OpenBangla Keyboard whenever you like. If you need instructions on how to type using OpenBangla Keyboard, visit [here](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Getting-started-using-OpenBangla-Keyboard).
