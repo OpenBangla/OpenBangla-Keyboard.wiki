@@ -5,7 +5,7 @@
 * [Package](Installing-OpenBangla-Keyboard)
 
 **Configuration**
-* [Ubuntu Unity DE (=< 17.04)](Configure-on-Unity-DE)
-* [Ubuntu Gnome DE (>= 17.10)](Configure-on-Gnome-DE)
+* [Ubuntu Unity DE](Configure-on-Unity-DE)
+* [Gnome DE](Configure-on-Gnome-DE)
 * [MATE DE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-MATE-DE)
 * [KDE](Configure-on-KDE)
