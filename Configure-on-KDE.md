@@ -30,4 +30,4 @@ export QT_IM_MODULE=ibus
 export XMODIFIERS=@im=ibus
 ```
 
-7. এবার একবার `logout` করে `login` করুন। এখন থেকে `OpenBangla Keyboard` ব্যাবহার করে [টাইপ](Getting-started-using-OpenBangla-Keyboard) করতে পারবেন।
+7. এবার একবার `logout` করে `login` করুন। এখন থেকে `OpenBangla Keyboard` ব্যবহার করে [টাইপ](Getting-started-using-OpenBangla-Keyboard) করতে পারবেন।
