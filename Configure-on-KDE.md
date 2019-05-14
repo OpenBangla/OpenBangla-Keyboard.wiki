@@ -32,7 +32,7 @@ export XMODIFIERS=@im=ibus
 
 7. এবার একবার `logout` করে `login` করুন। এখন থেকে `OpenBangla Keyboard` ব্যবহার করে [টাইপ](Getting-started-using-OpenBangla-Keyboard) করতে পারবেন।
 
-নোটঃ যদি Libre Office ব্যবহার করতে সমস্যা হয়ে থাকে এই লাইনটি `~/.bashrc` অথবা `~/.zshrc` ফাইল এ যোগ করে নিবেন। 
+**নোটঃ** যদি Libre Office ব্যবহার করতে সমস্যা হয়ে থাকে এই লাইনটি `~/.bashrc` অথবা `~/.zshrc` ফাইল এ যোগ করে নিবেন। 
 ```bash
 export OOO_FORCE_DESKTOP="gnome" libreoffice
 ```
