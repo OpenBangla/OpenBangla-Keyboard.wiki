@@ -9,28 +9,30 @@ We provide Deb packages for Ubuntu 16.04 LTS, 17.10 and 18.04 LTS version. Downl
 ```bash
 $ sudo apt install ./path/to/OpenBanglaKeyboard/package.deb
 ```
-After the installation completes, you have to log out from your session. If your Ubuntu version is 17.04 or earlier visit [Configure on Unity DE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-Unity-DE) otherwise visit [Configure on Gnome DE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-Gnome-DE). For configuring on MATE desktop environment, visit [Configure on MATE DE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-MATE-DE)
+After the installation completes, you have to log out from your session. If you use Ubuntu version 17.04 or earlier visit [Configure on Unity DE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-Unity-DE) otherwise visit [Configure on Gnome DE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-Gnome-DE). For configuring on MATE desktop environment, visit [Configure on MATE DE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-MATE-DE), or [Configure on KDE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-KDE) if you use KDE Plasma 5.
+
 ### Fedora and its derivatives
 We provide RPM package for Fedora 27 version. Download installation package from [releases page](https://github.com/OpenBangla/OpenBangla-Keyboard/releases) and install OpenBangla Keyboard on your system by opening the file in Software Installer or by running the following command:
 ```bash
 $ sudo dnf install ./path/to/OpenBanglaKeyboard/package.rpm
 ```
 After the installation completes, you have to log out of your session. You will need to [configure Gnome DE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-Gnome-DE) for OpenBangla Keyboard to work.
+
 ### Arch Linux and it's derivatives
 There are two packages for OpenBangla-Keyboard in the Arch User Repository(AUR). Use `openbangla-keyboard` if you want to make and install the package from source. Otherwise, use `openbangla-keyboard-bin` to use the binary package released for Arch and its derivatives by the maintainer. You can install it in one command with your favorite aur helper. Example commands for some popular tools:
-```
-$ ## openbangla-keyboard
-$ pacaur -S openbangla-keyboard
-$ yay -S openbangla-keyboard
-$ yaourt -S openbangla-keyboard
 
-$ ## openbangla-keyboard-bin
-$ pacaur -S openbangla-keyboard-bin
-$ yay -S openbangla-keyboard-bin
-$ yaourt -S openbangla-keyboard-bin
-```
+#### `openbangla-keyboard`
+- `$ pacaur -S openbangla-keyboard`
+- `$ yay -S openbangla-keyboard`
+- `$ yaourt -S openbangla-keyboard`
+
+#### `openbangla-keyboard-bin`
+- `$ pacaur -S openbangla-keyboard-bin`
+- `$ yay -S openbangla-keyboard-bin`
+- `$ yaourt -S openbangla-keyboard-bin`
+
 Or install manually:
-```
+```bash
 sudo pacman -S base-devel git
 git clone https://aur.archlinux.org/openbangla-keyboard.git
 cd openbangla-keyboard
@@ -40,8 +42,9 @@ We also provide a `.pkg.tar.xz` package for Arch Linux which you can easily inst
 ```bash
 $ sudo pacman -U <package.pkg.tar.xz>
 ```
-After the installation completes, you have to log out of your session. You will have to configure your desktop environment. Please visit [wiki for details](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki).
-### Other
-Linux packages can be downloaded from [here](https://github.com/OpenBangla/OpenBangla-Keyboard/releases)
+After the installation completes, you will have to log out of your session, and configure your desktop environment. Visit [this page](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configuring-Environment) for details.
+
+### Other distributions
+All available packages for distributions can be downloaded from [here](https://github.com/OpenBangla/OpenBangla-Keyboard/releases)
 
 How to uninstall:
