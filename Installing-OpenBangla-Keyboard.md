@@ -4,7 +4,7 @@ Here we will show how to install OpenBangla Keyboard. Don't be afraid, installin
 ## Before you start
 > If you had installed OpenBangla Keyboard 1.2.0 or earlier version, please uninstall it first.
 > Make sure you have a working internet connection. Your package manager might need to download dependencies when installing.
-### Ubuntu and its derivatives
+### Ubuntu/Debian and its derivatives
 We provide Deb packages for Ubuntu 16.04 LTS, 17.10 and 18.04 LTS version. Download installation package from [releases page](https://github.com/OpenBangla/OpenBangla-Keyboard/releases) and install OpenBangla Keyboard on your system by opening the file in Software Installer or by running the following command:
 ```bash
 $ sudo apt install ./path/to/OpenBanglaKeyboard/package.deb
@@ -46,5 +46,3 @@ After the installation completes, you will have to log out of your session, and 
 
 ### Other distributions
 All available packages for distributions can be downloaded from [here](https://github.com/OpenBangla/OpenBangla-Keyboard/releases)
-
-How to uninstall:
