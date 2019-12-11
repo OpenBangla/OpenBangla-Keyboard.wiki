@@ -40,7 +40,7 @@ makepkg -risc
 ```
 We also provide a `.pkg.tar.xz` package for Arch Linux which you can easily install by following any of the above instruction for `openbangla-keyboard-bin`. If you want to install it manually, download the installation package from [releases page](https://github.com/OpenBangla/OpenBangla-Keyboard/releases) and install OpenBangla Keyboard on your system by running the following command:
 ```bash
-$ sudo pacman -U <package.pkg.tar.xz>
+$ sudo pacman -U package.pkg.tar.xz
 ```
 After the installation completes, you will have to log out of your session, and configure your desktop environment. Visit [this page](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configuring-Environment) for details.
 
