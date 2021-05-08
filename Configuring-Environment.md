@@ -4,3 +4,4 @@ After you have successfully [installed OpenBangla Keyboard](https://github.com/O
 - [Unity Desktop Environment](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-Unity-DE)
 - [MATE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-MATE-DE)
 - [KDE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-KDE)
+- [Cinnamon DE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-Cinnamon-DE)
