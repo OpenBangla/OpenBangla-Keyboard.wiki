@@ -9,3 +9,4 @@
 * [Gnome DE](Configure-on-Gnome-DE)
 * [MATE DE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-MATE-DE)
 * [KDE](Configure-on-KDE)
+* [Cinnamon](Configure-on-Cinnamon-DE)
