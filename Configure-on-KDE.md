@@ -29,6 +29,10 @@ export GTK_IM_MODULE=ibus
 export QT_IM_MODULE=ibus
 export XMODIFIERS=@im=ibus
 ```
+তবে আপনি যদি মাঞ্জারো ব্যবহারকারী হন, তাহলে `manjaro-asian-input-support-ibus` প্যাকেজটি ইন্সটল করলেই `Shell` কনফিগার হয়ে যাবে:
+```
+sudo pacman -S manjaro-asian-input-support-ibus
+```
 
 7. এবার একবার `logout` করে `login` করুন। এখন থেকে `OpenBangla Keyboard` ব্যবহার করে [টাইপ](Getting-started-using-OpenBangla-Keyboard) করতে পারবেন।
 
