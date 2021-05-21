@@ -15,7 +15,7 @@ export XMODIFIERS=@im=ibus
 
 ২. এরপর ~/.config/autostart/ ফোল্ডারে একটি `ibus.desktop` নামে একটি ফাইল তৈরি করতে হবে। এর ফলে Panel এর সিস্টেম ট্রেতে ibus shortcut তৈরি হবে এবং প্রতিবার কম্পিউটার on করার পর `ibus` autostart হবে। এইজন্য `Terminal` ওপেন করে নিচের কোড রান করাতে হবে- 
 ```bash
-touch & nano ~/.config/autostart/ibus.dektop
+nano ~/.config/autostart/ibus.dektop
 ```
 এরপর নিচের কোডগুলো কপি করে পেস্ট করে দিতে হবে। 
 ```bash
