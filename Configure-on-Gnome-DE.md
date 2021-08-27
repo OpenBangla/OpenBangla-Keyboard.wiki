@@ -5,7 +5,9 @@
 ### যা করা লাগবে:
 ![Search](https://preview.ibb.co/cwvKX7/Screenshot_from_2018_04_01_00_20_01_c.png)
 
-প্রথমে সার্চ মেনু থেকে Settings খুঁজে বের করে ক্লিক করতে হবে। ক্লিক করার পর এরকম একটু Screen আসবে। শেখান থেকে আমাদের `Region & Language` Tab এ ক্লিক করতে হবে । 
+প্রথমে সার্চ মেনু থেকে Settings খুঁজে বের করে ক্লিক করতে হবে। ক্লিক করার পর এরকম একটু Screen আসবে। শেখান থেকে আমাদের `Region & Language` Tab এ ক্লিক করতে হবে ।
+
+NB: In Fedora 34 (Gnome 40) the `Input Source` is located in `Keyboard`, not `Region & Language` Tab. 
 
 ![Region and Language](https://preview.ibb.co/d8YnkS/Screenshot_from_2018_04_01_00_21_27.png)
 
