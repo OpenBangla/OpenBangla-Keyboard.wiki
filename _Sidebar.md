@@ -10,4 +10,4 @@
 * [MATE DE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-MATE-DE)
 * [KDE](Configure-on-KDE)
 * [Cinnamon](Configure-on-Cinnamon-DE)
-* [LXDE] [Configure on LXDE]
+* [LXDE](Configure on LXDE)
