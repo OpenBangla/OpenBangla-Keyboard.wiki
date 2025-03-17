@@ -9,13 +9,16 @@
 ### যা করা লাগবে:
 
 1. প্রথমে `ibus preferences` Start মেনু থেকে search করে click করুন।
+
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/JcvDtHZ/Screenshot-20190301-121841.png" alt="Screenshot-20190301-121841" border="5" /></a>
 
 2. প্রোগ্রামটি চালু হলে এরকম একটি warning দিতে পারে। আপাতত এটাকে `OK` চাপ দিয়ে ignore করুন। 
+
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/xzTDRdJ/ibus-Warning.png" alt="ibus-Warning" border="0" /></a>
 
 3. এরপর এরকম একটি Window আসবে সেখানে `Input Method` tab এ গিয়ে `Add` বাটন এ ক্লিক করুন। 
-<a href="https://ibb.co/XFv1hwc"><img src="https://i.ibb.co/QY1L25y/Screenshot-20190301-120156.png" alt="Screenshot-20190301-120156" border="0" /></a>
+
+<a href="https://ibb.co.com/JwySKSzH"><img src="https://i.ibb.co.com/Q3Cxfx6M/Screenshot-20250317-142033.png" alt="Screenshot-20250317-142033" border="0"></a>
 
 4. এই Window তে dot অংশে ক্লিক করার পর সব ভাষার লিস্ট আসবে, সেখান থেকে Bengali নির্বাচন করুন।
 
@@ -45,4 +48,16 @@ pacman -U ibus-input-support-*.pkg.tar.zst
 **নোটঃ** যদি Libre Office ব্যবহার করতে সমস্যা হয়ে থাকে এই লাইনটি `~/.bashrc` অথবা `~/.zshrc` ফাইল এ যোগ করে নিবেন। 
 ```bash
 export OOO_FORCE_DESKTOP="gnome" libreoffice
+```
+
+8. আপনি যদি `IBus Preferences` কে আপনার সিস্টেমে default input method হিসেবে ব্যবহার করতে চান। তাহলে, নিচে দেওয়ার লাইনগোলো `~/.config/autostart/ibus-daemon.desktop` এ যোগ করতে হবে। এতে করে আপনার সিস্টেম reboot দেওয়ার পরো `IBus Preferences` ব্যবহার করবে। 
+
+```
+[Desktop Entry]
+Type=Application
+Exec=ibus-daemon -rxRd
+Hidden=false
+NoDisplay=false
+Name=IBus Daemon
+Comment=Start IBus at login
 ```
