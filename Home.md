@@ -8,7 +8,8 @@ OpenBangla Keyboard is an OpenSource, Unicode compliant Bengali Input Method.
 * [Unity DE (=< 17.04)](Configure-on-Unity-DE)
 * [Gnome DE (>= 17.10)](Configure-on-Gnome-DE)
 * [MATE DE](Configure-on-MATE-DE)
-* [KDE](Configure-on-KDE)
+* [KDE Plasma IBus](Configure-on-KDE)
+* [KDE Plasma Fcitx 5](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/KDE-Plasma-Wayland-(Fcitx-5))
 * [Cinnamon DE](Configure-on-Cinnamon-DE)
 
 [Getting started using OpenBangla Keyboard](Getting-started-using-OpenBangla-Keyboard)
