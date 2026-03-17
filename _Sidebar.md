@@ -9,5 +9,5 @@
 * [Gnome DE](Configure-on-Gnome-DE)
 * [MATE DE](Configure-on-MATE-DE)
 * [KDE](Configure-on-KDE)
-* [Cinnamon](Configure-on-Cinnamon-DE)
+* [Cinnamon](Configure-on-Cinnamon-X11)
 * [LXDE](Configure-on-LXDE)
