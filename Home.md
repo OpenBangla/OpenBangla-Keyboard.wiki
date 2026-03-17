@@ -10,7 +10,7 @@ OpenBangla Keyboard is an OpenSource, Unicode compliant Bengali Input Method.
 * [MATE DE](Configure-on-MATE-DE)
 * [KDE Plasma IBus](Configure-on-KDE)
 * [KDE Plasma Fcitx 5 (develop branch)](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/KDE-Plasma-Fcitx)
-* [Cinnamon DE](Configure-on-Cinnamon-DE)
+* [Cinnamon X11](Configure-on-Cinnamon-X11)
 
 [Getting started using OpenBangla Keyboard](Getting-started-using-OpenBangla-Keyboard)
 
