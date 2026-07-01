@@ -8,9 +8,9 @@ Configuring Desktop Environment
 * [Cinnamon](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-Cinnamon)
 * [COSMIC](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-COSMIC/)
 * [GNOME](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-GNOME)
-* [LXDE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-LXDE)
 * [KDE Plasma - IBus](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-KDE-%E2%80%90-IBus)
 * [KDE Plasma - Fcitx](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-KDE-%E2%80%90-Fcitx)
+* [LXDE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-LXDE)
 * [MATE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-MATE)
 * [Unity](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-Unity)
 
