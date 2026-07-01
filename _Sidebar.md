@@ -5,9 +5,9 @@
 * [Package](Installing-OpenBangla-Keyboard)
 
 **Configuration**
-* [Ubuntu Unity DE](Configure-on-Unity-DE)
-* [Gnome DE](Configure-on-Gnome-DE)
-* [MATE DE](Configure-on-MATE-DE)
-* [KDE](Configure-on-KDE)
-* [Cinnamon](Configure-on-Cinnamon-X11)
+* [GNOME](Configure-on-Gnome-DE)
+* [MATE](Configure-on-MATE-DE)
+* [KDE Plasma - IBus](Configure-on-KDE)
+* [KDE Plasma - Fcitx (develop branch)](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/KDE-Plasma-Fcitx)
+* [Cinnamon X11](Configure-on-Cinnamon-X11)
 * [LXDE](Configure-on-LXDE)
