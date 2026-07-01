@@ -4,12 +4,15 @@ OpenBangla Keyboard is an OpenSource, Unicode compliant Bengali Input Method.
 ### You might want to see
 [Installing OpenBangla Keyboard](Installing-OpenBangla-Keyboard)
 
-[Configuring Desktop Environment](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configuring-Environment)
-* [GNOME](Configure-on-Gnome-DE)
-* [MATE](Configure-on-MATE-DE)
-* [KDE Plasma - IBus](Configure-on-KDE)
-* [KDE Plasma - Fcitx (develop branch)](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/KDE-Plasma-Fcitx)
-* [Cinnamon X11](Configure-on-Cinnamon-X11)
+Configuring Desktop Environment
+* [Cinnamon](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-Cinnamon)
+* [COSMIC](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-COSMIC/)
+* [GNOME](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-GNOME)
+* [LXDE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-LXDE)
+* [KDE Plasma - IBus](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-KDE-%E2%80%90-IBus)
+* [KDE Plasma - Fcitx](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-KDE-%E2%80%90-Fcitx)
+* [MATE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-MATE)
+* [Unity](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-Unity)
 
 [Getting started using OpenBangla Keyboard](Getting-started-using-OpenBangla-Keyboard)
 
