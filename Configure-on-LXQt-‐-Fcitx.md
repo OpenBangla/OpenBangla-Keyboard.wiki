@@ -2,7 +2,7 @@
 
 > <img width="453" height="583" alt="Screenshot_20260716_132836" src="https://github.com/user-attachments/assets/6117b2f7-3773-4d95-87cb-fc1ce798fa1f" />
 
-2. On the window that popped up, search input method named "openbangla keyboard". Click on the item saying "OpenBangla Keyboard" and add it by clicking on ⬅️ (left arrow).
+2. On the window that popped up, search input method named "openbangla keyboard". Click on the item saying "OpenBangla Keyboard" and add it by clicking on ⬅️ (left arrow) and click apply.
 
 > <img width="823" height="654" alt="Screenshot_20260716_132920" src="https://github.com/user-attachments/assets/04c65dc4-8946-4e8a-b9d8-faa5d1aa91e3" />
 
