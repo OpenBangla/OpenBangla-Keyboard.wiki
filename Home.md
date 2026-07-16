@@ -12,6 +12,7 @@ Configuring Desktop Environment
 * [KDE Plasma - Fcitx](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-KDE-%E2%80%90-Fcitx)
 * [LXDE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-LXDE)
 * [LXQt - Fcitx](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-LXQt-%E2%80%90-Fcitx)
+* [LXQt - IBus](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-LXQt-%E2%80%90-IBus)
 * [MATE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-MATE)
 * [Unity](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-Unity)
 
