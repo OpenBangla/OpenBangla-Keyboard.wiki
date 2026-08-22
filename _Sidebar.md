@@ -1,17 +1,22 @@
 **Getting Started**
-* [Home](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki)
+- [Home](Home)
 
 **Installation**
-* [Package](Installing-OpenBangla-Keyboard)
+- [Package](Installing-OpenBangla-Keyboard)
 
 **Configuration**
-* [Cinnamon](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-Cinnamon)
-* [COSMIC](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-COSMIC/)
-* [GNOME](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-GNOME)
-* [KDE Plasma - IBus](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-KDE-%E2%80%90-IBus)
-* [KDE Plasma - Fcitx](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-KDE-%E2%80%90-Fcitx)
-* [LXDE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-LXDE)
-* [LXQt - Fcitx](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-LXQt-%E2%80%90-Fcitx)
-* [LXQt - IBus](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-LXQt-%E2%80%90-IBus)
-* [MATE](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-MATE)
-* [Unity](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Configure-on-Unity)
+- [Cinnamon](Configure-on-Cinnamon)
+- [COSMIC](Configure-on-COSMIC)
+- [GNOME](Configure-on-GNOME)
+- [KDE Plasma - IBus](Configure-on-KDE-IBus)
+- [KDE Plasma - Fcitx](Configure-on-KDE-Fcitx)
+- [LXDE](Configure-on-LXDE)
+- [LXQt - Fcitx](Configure-on-LXQt-Fcitx)
+- [LXQt - IBus](Configure-on-LXQt-IBus)
+- [MATE](Configure-on-MATE)
+- [Unity](Configure-on-Unity)
+
+**Usage**
+- [Getting Started Using OpenBangla Keyboard](Getting-started-using-OpenBangla-Keyboard)
+- [Selecting a Keyboard Layout](How-to-Select-Keyboard-Layout-(other-than-Phonetic))
+- [Uninstalling OpenBangla Keyboard](Uninstalling-OpenBangla-Keyboard)
