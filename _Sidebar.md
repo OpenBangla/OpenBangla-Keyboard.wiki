@@ -17,6 +17,6 @@
 - [Unity](Configure-on-Unity)
 
 **Usage**
-- [Getting Started Using OpenBangla Keyboard](Getting-started-using-OpenBangla-Keyboard)
+- [Basic Usage](Getting-started-using-OpenBangla-Keyboard)
 - [Selecting a Keyboard Layout](How-to-Select-Keyboard-Layout-(other-than-Phonetic))
 - [Uninstalling OpenBangla Keyboard](Uninstalling-OpenBangla-Keyboard)
