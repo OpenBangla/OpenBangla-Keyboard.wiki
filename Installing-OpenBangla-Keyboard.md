@@ -1,5 +1,3 @@
-# Installing OpenBangla Keyboard
-
 Here we will show how to install OpenBangla Keyboard. Don't be afraid, installing OpenBangla Keyboard is very easy!
 
 ## Before you start
