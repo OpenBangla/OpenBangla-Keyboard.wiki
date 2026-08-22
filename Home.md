@@ -5,7 +5,7 @@ OpenBangla Keyboard is an Open-source, Unicode compliant Bengali Input Method.
 - [Installing OpenBangla Keyboard](Installing-OpenBangla-Keyboard)
 - [Configuring Desktop Environment](Configuring-Environment)
 - [Getting started using OpenBangla Keyboard](Getting-started-using-OpenBangla-Keyboard)
-- [How to Select Keyboard Layout (other than Phonetic)](How-to-Select-Keyboard-Layout-(other-than-Phonetic))
+- [Selecting Keyboard Layout](Selecting-Keyboard-Layout)
 - [Uninstalling OpenBangla Keyboard](Uninstalling-OpenBangla-Keyboard)
 
 ## Quick Links
