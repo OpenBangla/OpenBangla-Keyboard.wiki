@@ -6,6 +6,9 @@ Here we will show how to install OpenBangla Keyboard. Don't be afraid, installin
 >
 > Make sure you have a working internet connection, since the installer needs to download files during setup.
 
+> [!TIP]
+> Looking to install or test the latest features from the development branch? Check out the [Develop Branch Installation Guide](https://github.com/OpenBangla/OpenBangla-Keyboard/discussions/420).
+
 ## Installing from a package
 
 You can download a prebuilt package directly from the [releases page](https://github.com/OpenBangla/OpenBangla-Keyboard/releases) and install it manually.
@@ -86,3 +89,5 @@ cmake ..
 make
 sudo make install
 ```
+
+https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Installing-OpenBangla-Keyboard#finally
