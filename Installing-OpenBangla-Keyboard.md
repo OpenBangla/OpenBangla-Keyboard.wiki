@@ -59,19 +59,19 @@ OpenBangla Keyboard currently has the following build dependencies:
 ```sh
 # Pick one and run the command for your distribution:
 
-# Ubuntu / Debian
+# Ubuntu / Debian (apt)
 sudo apt-get install build-essential rustc cargo cmake libibus-1.0-dev qtbase5-dev qtbase5-dev-tools libzstd-dev
 
-# Fedora
+# Fedora (dnf)
 sudo dnf install @buildsys-build rust cargo cmake qt5-qtdeclarative-devel ibus-devel libzstd-devel
 
-# Arch Linux
+# Arch Linux (pacman)
 sudo pacman -S base-devel rust cmake qt5-base libibus zstd
 
-# openSUSE
+# openSUSE (zypper)
 sudo zypper install libQt5Core-devel libQt5Widgets-devel libQt5Network-devel libzstd-devel libzstd1 cmake make ninja rust ibus-devel ibus clang gcc patterns-devel-base-devel_basis
 
-# Solus
+# Solus (eopkg)
 sudo eopkg install -c system.devel rust qt5-base-devel ibus-devel zstd-devel git
 ```
 ### Building & Installing
