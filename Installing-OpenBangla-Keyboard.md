@@ -16,13 +16,13 @@ You can download a prebuilt package directly from the [releases page](https://gi
 ```sh
 # Pick one and run the command for your distribution:
 
-# Ubuntu / Debian
+# Ubuntu / Debian (apt)
 sudo apt install ./OpenBangla-Keyboard_*.deb
 
-# Fedora
+# Fedora (dnf)
 sudo dnf install ./OpenBangla-Keyboard_*.rpm
 
-# Arch Linux
+# Arch Linux (pacman)
 sudo pacman -U ./OpenBangla-Keyboard_*.pkg.tar.zst
 ```
 
