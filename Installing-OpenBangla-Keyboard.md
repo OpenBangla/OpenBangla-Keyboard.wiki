@@ -1,58 +1,37 @@
 Here we will show how to install OpenBangla Keyboard. Don't be afraid, installing OpenBangla Keyboard is very easy!
 
 ## Before you start
-
-> If you had installed OpenBangla Keyboard 1.5.1 or an earlier version, [please uninstall it first](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Uninstalling-OpenBangla-Keyboard).
+> [!IMPORTANT]
+> If you have an older version installed, please [uninstall](https://github.com/OpenBangla/OpenBangla-Keyboard/wiki/Uninstalling-OpenBangla-Keyboard) it first.
 >
 > Make sure you have a working internet connection, since the installer needs to download files during setup.
-
-## Quick install
-
-Open your terminal and run this command in your **bash** shell. It has to be bash — otherwise it won't work:
-
-```bash
-bash -c "$(wget -q https://raw.githubusercontent.com/OpenBangla/OpenBangla-Keyboard/master/tools/install.sh -O -)"
-```
-
-> **Note:** This install script is planned for removal in a future release and doesn't support every distro. If it doesn't work on yours, use the package-based install below instead — please don't open an issue asking for the script to support a specific distro.
-
-If you run into any other problems, please create an [Issue](https://github.com/OpenBangla/OpenBangla-Keyboard/issues).
 
 ## Installing from a package
 
 You can download a prebuilt package directly from the [releases page](https://github.com/OpenBangla/OpenBangla-Keyboard/releases) and install it manually.
 
-### Ubuntu/Debian and their derivatives
+```sh
+# Pick one and run the command for your distribution:
 
-```bash
-sudo apt install ./OpenBangla-Keyboard_2.0.0-ubuntu25.04.deb
-```
+# Ubuntu / Debian
+sudo apt install ./OpenBangla-Keyboard_*.deb
 
-*(Use the `debian13` package instead of `ubuntu25.04` if you're on Debian.)*
+# Fedora
+sudo dnf install ./OpenBangla-Keyboard_*.rpm
 
-### Fedora and its derivatives
-
-```bash
-sudo dnf install ./OpenBangla-Keyboard_2.0.0-fedora42.rpm
-```
-
-### Arch Linux and its derivatives
-
-```bash
-sudo pacman -U OpenBangla-Keyboard_2.0.0-archlinux.pkg.tar.zst
+# Arch Linux
+sudo pacman -U ./OpenBangla-Keyboard_*.pkg.tar.zst
 ```
 
 Arch users also have the AUR available — see below.
 
-## Arch Linux — AUR
-
 ```bash
 paru -S openbangla-keyboard-bin
 ```
-
-The AUR also has `openbangla-keyboard` (builds from the latest release source) and `openbangla-keyboard-git` (builds from the latest commit) if you'd rather not use the prebuilt binary. 
-
-Swap in `yay` or your preferred AUR helper as needed.
+> [!NOTE]
+> The AUR also has `openbangla-keyboard` (builds from the latest release source) and `openbangla-keyboard-git` (builds from the latest commit) if you'd rather not use the prebuilt binary. 
+>
+> Swap in `yay` or your preferred AUR helper as needed.
 
 ## Other distributions
 
@@ -76,33 +55,22 @@ OpenBangla Keyboard currently has the following build dependencies:
 - iBus development library
 - Zstandard compression library (zstd)
 
-### Ubuntu & Debian derivatives
+```sh
+# Pick one and run the command for your distribution:
 
-```bash
+# Ubuntu / Debian
 sudo apt-get install build-essential rustc cargo cmake libibus-1.0-dev qtbase5-dev qtbase5-dev-tools libzstd-dev
-```
 
-### Fedora
-
-```bash
+# Fedora
 sudo dnf install @buildsys-build rust cargo cmake qt5-qtdeclarative-devel ibus-devel libzstd-devel
-```
 
-### Arch Linux & its derivatives
-
-```bash
+# Arch Linux
 sudo pacman -S base-devel rust cmake qt5-base libibus zstd
-```
 
-### openSUSE
-
-```bash
+# openSUSE
 sudo zypper install libQt5Core-devel libQt5Widgets-devel libQt5Network-devel libzstd-devel libzstd1 cmake make ninja rust ibus-devel ibus clang gcc patterns-devel-base-devel_basis
-```
 
-### Solus
-
-```bash
+# Solus
 sudo eopkg install -c system.devel rust qt5-base-devel ibus-devel zstd-devel git
 ```
 
@@ -110,14 +78,12 @@ sudo eopkg install -c system.devel rust qt5-base-devel ibus-devel zstd-devel git
 
 Once you have the required libraries and binaries installed, clone the repository and change into the cloned folder:
 
-```bash
+```sh
+# Clone the repository and navigate into the project folder
 git clone --recursive https://github.com/OpenBangla/OpenBangla-Keyboard.git
 cd OpenBangla-Keyboard
-```
 
-Then run the build commands:
-
-```bash
+# Create a build directory, compile, and install
 mkdir build && cd build
 cmake ..
 make
