@@ -29,9 +29,7 @@ Arch users also have the AUR available — see below.
 paru -S openbangla-keyboard-bin
 ```
 > [!NOTE]
-> The AUR also has `openbangla-keyboard` (builds from the latest release source) and `openbangla-keyboard-git` (builds from the latest commit) if you'd rather not use the prebuilt binary. 
->
-> Swap in `yay` or your preferred AUR helper as needed.
+> The AUR also has `openbangla-keyboard` (builds from the latest release source) and `openbangla-keyboard-git` (builds from the latest commit) if you'd rather not use the prebuilt binary. Swap in `yay` or your preferred AUR helper as needed.
 
 ## Other distributions
 
@@ -73,10 +71,9 @@ sudo zypper install libQt5Core-devel libQt5Widgets-devel libQt5Network-devel lib
 # Solus
 sudo eopkg install -c system.devel rust qt5-base-devel ibus-devel zstd-devel git
 ```
+### Building & Installing
 
-### Building
-
-Once you have the required libraries and binaries installed, clone the repository and change into the cloned folder:
+After installing the required dependencies, clone the repository, compile the source code, and install the package on your system:
 
 ```sh
 # Clone the repository and navigate into the project folder
