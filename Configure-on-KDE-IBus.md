@@ -10,23 +10,24 @@
 
 1. প্রথমে `ibus preferences` Start মেনু থেকে search করে click করুন।
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/JcvDtHZ/Screenshot-20190301-121841.png" alt="Screenshot-20190301-121841" border="5" /></a>
+<img width="480" height="624" alt="image" src="https://github.com/user-attachments/assets/446705c4-d32f-45ae-8e74-929072973a12" />
 
 2. প্রোগ্রামটি চালু হলে এরকম একটি warning দিতে পারে। আপাতত এটাকে `OK` চাপ দিয়ে ignore করুন। 
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/xzTDRdJ/ibus-Warning.png" alt="ibus-Warning" border="0" /></a>
+<img width="575" height="225" alt="image" src="https://github.com/user-attachments/assets/67da25fe-dd76-46fe-bea9-3a280ca94797" />
 
 3. এরপর এরকম একটি Window আসবে সেখানে `Input Method` tab এ গিয়ে `Add` বাটন এ ক্লিক করুন। 
 
-<a href="https://ibb.co.com/JwySKSzH"><img src="https://i.ibb.co.com/Q3Cxfx6M/Screenshot-20250317-142033.png" alt="Screenshot-20250317-142033" border="0"></a>
+<img width="640" height="515" alt="image" src="https://github.com/user-attachments/assets/69fa20f1-463c-4264-aa23-0ea05b73b9b7" />
 
 4. এই Window তে dot অংশে ক্লিক করার পর সব ভাষার লিস্ট আসবে, সেখান থেকে Bengali নির্বাচন করুন।
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/fMgVpR6/Screenshot-20190301-120323.png" alt="Screenshot-20190301-120323" border="0" /></a>    <a href="https://imgbb.com/"><img src="https://i.ibb.co/3dcNZC2/Screenshot-20190301-120339.png" alt="Screenshot-20190301-120339" border="0" /></a>
+<img width="295" height="375" alt="image" src="https://github.com/user-attachments/assets/e81eca8c-3585-4f56-a512-83a59ad6c1c9" />
+<img width="295" height="375" alt="image" src="https://github.com/user-attachments/assets/9cb9a4dc-babb-4289-b9c3-d4cd3f08fcf4" />
 
 5. এবার `OpenBangla Keyboard` নির্বাচন করুন এবং `Add` বাটন চাপুন।
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/SdNBrLX/Screenshot-20190301-120347.png" alt="Screenshot-20190301-120347" border="0" /></a>
+<img width="295" height="375" alt="image" src="https://github.com/user-attachments/assets/01e703c9-8491-4dc4-a6d2-18fce76e7e4f" />
 
 6. কাজ প্রায় শেষ। এবার আপনার `Shell` এর কনফিগার ফাইল এ এই তিন লাইন যোগ করে নিতে হবে। অধিকাংশ মানুষ Bash / ZSH ব্যাবহার করে তাদের জন্য যথাক্রমে `~/.bashrc` অথবা `~/.zshrc` ফাইল এ এই লাইন গুলো যোগ করে নিতে হবে। আমাদের পক্ষে সব `shell` এর config দেওয়া সম্ভব নয়। যারা অন্য গুলো ব্যাবহার করেন তারা নিজ দায়িত্বে এই কমান্ড এর সমতুল্য কমান্ড বসিয়ে নিবেন। 
 ```bash
