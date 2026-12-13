@@ -1,4 +1,4 @@
-> [!NOTE]
+> [!IMPORTANT]
 > This wiki has been archived. All pages have been migrated to the [new website](https://github.com/OpenBangla/new-website).
 >
 > Please open issues and submit pull requests in that repository.
